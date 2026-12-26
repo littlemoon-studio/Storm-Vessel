@@ -291,7 +291,7 @@
             "product_list_text_phmMki": {
               "type": "_product-list-text",
               "settings": {
-                "text": "<h3>GIFTS UNDER 50 BUCKS.</h3>",
+                "text": "<h3>Up to 35% Off</h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -661,6 +661,7 @@
       "block_order": [
         "text_7PzxCW"
       ],
+      "disabled": true,
       "custom_css": [],
       "name": "t:names.marquee_section",
       "settings": {
@@ -673,6 +674,7 @@
     },
     "storm_split": {
       "type": "split-collection",
+      "disabled": true,
       "custom_css": [
         ".storm-card__media {background: transparent;}"
       ],
