@@ -49,7 +49,7 @@
           "type": "tile",
           "settings": {
             "label": "20-50% off",
-            "title": "shop all\nBlack Friday",
+            "title": "shop all\nBlocking Day",
             "link": "/collections/black-friday",
             "background": "#1e1e1e",
             "label_color": "#f7f5e0",
@@ -91,7 +91,7 @@
           "type": "_slide",
           "settings": {
             "media_type_1": "image",
-            "image_1": "shopify://shop_images/DSC00614_jpg.webp",
+            "image_1": "shopify://shop_images/IMG_1516.jpg",
             "content_direction": "column",
             "vertical_on_mobile": true,
             "horizontal_alignment": "flex-start",
@@ -182,7 +182,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h2>Gifts for Surfers</h2>",
+                    "text": "<h2>Up to 35% Off</h2>",
                     "width": "fit-content",
                     "max_width": "narrow",
                     "alignment": "left",
@@ -208,7 +208,7 @@
                   "type": "button",
                   "name": "t:names.button",
                   "settings": {
-                    "label": "Shop now",
+                    "label": "Shop Boxing Day Sale",
                     "link": "shopify://collections/gift-for-surfers",
                     "open_in_new_tab": false,
                     "style_class": "button-secondary",
@@ -611,7 +611,7 @@
       },
       "name": "[NEW] Product list",
       "settings": {
-        "collection": "stocking-stuffers",
+        "collection": "boxing-day-sale",
         "layout_type": "carousel",
         "carousel_on_mobile": true,
         "max_products": 11,
